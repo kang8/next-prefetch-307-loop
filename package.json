@@ -1,0 +1,19 @@
+{
+  "name": "next-prefetch-307-loop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "start": "next start -p 3000",
+    "proxy": "node scripts/proxy-307.mjs",
+    "count": "node scripts/count-prefetches.mjs"
+  },
+  "dependencies": {
+    "next": "16.4.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "playwright": "1.64.1"
+  }
+}
